@@ -1,5 +1,5 @@
 # Circl Mentorship Platform
-[live app] (https://mahmoudabusaman.pythonanywhere.com/dashboard/)
+[live app](https://mahmoudabusaman.pythonanywhere.com/dashboard/)
 
 Circl is a modern, dual-sided mentorship application designed to facilitate knowledge sharing through a structured, token-based economy. Built with a focus on professional growth, it allows users to switch seamlessly between being a mentor and a mentee, ensuring a continuous loop of learning and teaching.
 
